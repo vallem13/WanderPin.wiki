@@ -39,3 +39,6 @@
 ### 8. AWS Implementation
 > * When submitting a pin, logged-in users can upload image files of approved file extensions.
 > * Users can upload an image for a profile picture of approved file extensions.
+
+### 8. Search
+> * Logged-in users can search other users' boards and pins and view them.
