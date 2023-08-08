@@ -57,7 +57,7 @@ As a logged-in user, I want to log out via an easy-to-find log-out button on the
 
 As a logged-in user, I want to be able to create and Pin.
 
-    * When I'm on the /new-pin page:
+   * When I'm on the `/new-pin` page:
       
       1. I can create a new pin.
       2. So that I can add pictures, videos, and website links to it.
@@ -80,7 +80,7 @@ As a logged-in, I want to be able to view my Pins.
 
 As a logged-in user, I want to be able to edit my Pins by clicking an Edit button associated with the Pin anywhere that Pin appears.
 
-   * When I'm on the `/pins`, `/pins/:id`, or /users/:id/pins pages:
+   * When I'm on the /pins, /pins/:id, or /users/:id/pins pages:
 
       1. I can click "Edit" to make permanent changes to the pins I have posted.
       2. So that I can fix any errors I make on my pin.
@@ -99,7 +99,7 @@ As a logged-in user, I want to be able to delete my Pins by clicking a Delete bu
 
 As a logged-in user, I want to be able to create and post a Board.
 
-    * When I'm on the /new-board page:
+   * When I'm on the /new-board page:
       
       1. I can create a new board.
       2. So that I can add pins.
