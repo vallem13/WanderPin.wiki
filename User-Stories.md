@@ -51,9 +51,11 @@ As a logged-in user, I want to log out via an easy-to-find log-out button on the
       1. I can log out of my account and be redirected to a page displaying recent FauxTweets.
       2. So that I can easily log out to keep my information secure.
 
-FauxTweets
-Create FauxTweets
-As a logged in user, I want to be able to post new FauxTweets.
+# Board
+
+## Create a Board
+
+As a logged-in user, I want to be able to create and Board.
 When I'm on the /new-fauxtweet page:
 I can write and submit a new FauxTweet.
 So that I can share my thoughts and memes with my friends.
