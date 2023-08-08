@@ -19,7 +19,7 @@
 > * Users should be able to update their boards.
 > * Users should be able to delete their boards.
 
-### 4. Hosting on Heroku
+### 4. Hosting on Render
 
 ## Future Features
 
