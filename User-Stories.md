@@ -56,13 +56,17 @@ As a logged-in user, I want to log out via an easy-to-find log-out button on the
 ## Create a Board
 
 As a logged-in user, I want to be able to create and Board.
-When I'm on the /new-fauxtweet page:
-I can write and submit a new FauxTweet.
-So that I can share my thoughts and memes with my friends.
-Viewing FauxTweets
-As a logged in or logged out user, I want to be able to view a selection of the most recent FauxTweets.
 
-When I'm on the /fauxtweets page:
+    * When I'm on the /new-board page:
+      
+      1. I can create a new board.
+      2. So that I can add pins to it.
+
+Viewing Boards
+
+As a logged-in, I want to be able to view my boards.
+
+When I'm on the `/all-boards` page:
 I can view the ten most recently posted FauxTweets.
 So that I can read and interact with the thoughts and memes of my friends.
 As a logged in or logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
