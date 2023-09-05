@@ -1,3 +1,4 @@
 
-<img width="917" alt="Screenshot 2023-08-08 at 12 14 32 AM" src="https://github.com/vallem13/WanderPin/assets/121201645/8020a47c-acd2-4abc-9a3e-227b7e6928eb">
+<img width="1020" alt="Screenshot 2023-09-05 at 5 31 54 PM" src="https://github.com/vallem13/WanderPin/assets/121201645/493ffc97-8d07-40ad-b375-37b85dd57256">
+
 
